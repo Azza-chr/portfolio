@@ -862,6 +862,40 @@
     </div>
     <div class="proj-grid">
 
+      <!-- SMART HEALTHCARE -->
+      <div class="proj-card stagger-item tilt">
+        <div class="proj-header">
+          <div class="proj-meta">
+            <span class="proj-icon">
+              <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </span>
+            <span class="proj-type">Microservices</span>
+            <span class="proj-sep">·</span>
+            <span class="proj-yr">2026</span>
+          </div>
+        </div>
+        <h3 class="proj-name">Smart Healthcare Platform</h3>
+        <p class="proj-desc">Connected-hospital backend where a critical heart rate automatically triggers an insurance check, an emergency slot, an ambulance reference and an intervention sheet.</p>
+        <ul class="proj-bullets" id="bullets-health">
+          <li>Independent services using REST, SOAP, GraphQL and gRPC</li>
+          <li>API Gateway with JWT authentication and role-based access</li>
+          <li>Orchestrated alert workflow with journal and degraded mode</li>
+          <li>Fully containerized with Docker Compose, plus an IoT simulator</li>
+        </ul>
+        <button class="proj-toggle" onclick="toggleBullets('health', this)" aria-expanded="false">
+          Read more <span class="toggle-arrow">∨</span>
+        </button>
+        <div class="proj-techs">
+          <span class="ptag">Spring Boot</span><span class="ptag">gRPC</span><span class="ptag">SOAP</span><span class="ptag">GraphQL</span><span class="ptag">PostgreSQL</span><span class="ptag">Docker</span>
+        </div>
+        <div class="proj-links">
+          <a href="https://github.com/Azza-chr/smart-healthcare-platform" target="_blank" rel="noopener" class="proj-link-gh">
+            <svg viewBox="0 0 24 24"><use href="#i-gh"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+
       <!-- VISIONAGENT -->
       <div class="proj-card stagger-item tilt">
         <div class="proj-header">
@@ -1118,6 +1152,10 @@
       <div class="s-line"></div>
     </div>
     <div class="cert-photo-grid">
+      <button class="cert-photo stagger-item" onclick="openCertLightbox('nvidia-agentic-ai.png','NVIDIA — Building Agentic AI Applications with LLMs')">
+        <img src="nvidia-agentic-ai.png" alt="NVIDIA Building Agentic AI Applications with Large Language Models certificate" loading="lazy">
+        <span class="cert-photo-label">Building Agentic AI Applications with Large Language Models — Certificate of Competency, NVIDIA</span>
+      </button>
       <button class="cert-photo stagger-item" onclick="openCertLightbox('nvidia-diffusion.png','NVIDIA — Generative AI with Diffusion Models')">
         <img src="nvidia-diffusion.png" alt="NVIDIA Generative AI with Diffusion Models certificate" loading="lazy">
         <span class="cert-photo-label">Generative AI with Diffusion Models — Certificate of Competency, NVIDIA</span>
